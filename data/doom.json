@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-05T13:17:12+00:00",
-  "score": 41,
+  "updated": "2026-12-05T14:17:11+00:00",
+  "score": 42,
   "level": "Stockpiling Beans",
   "emoji": "🟠",
   "forecast": "Heavy hysteria moving in. Canned goods advisory in effect until further notice.",
   "method": "word-list",
-  "sampleSize": 461,
+  "sampleSize": 468,
   "sources": {
-    "bluesky": 111,
+    "bluesky": 118,
     "mastodon": 300,
     "news": 50
   },
   "bySource": {
-    "bluesky": 23,
-    "mastodon": 13,
+    "bluesky": 22,
+    "mastodon": 12,
     "news": 1
   },
   "topWords": [
@@ -22,24 +22,16 @@
     "it's over",
     "crisis",
     "doomsday",
-    "armageddon"
+    "end times"
   ],
-  "intensity": 29,
+  "intensity": 28,
   "volume": {
-    "score": 47,
-    "ratio": 0.93,
+    "score": 50,
+    "ratio": 1.0,
     "learning": false,
-    "postsPerHour": 90
+    "postsPerHour": 105
   },
   "history": [
-    {
-      "t": "2026-11-28T14:17:11+00:00",
-      "score": 42,
-      "vol": {
-        "bluesky": 57.66,
-        "mastodon": 4.49
-      }
-    },
     {
       "t": "2026-11-28T15:17:14+00:00",
       "score": 41,
@@ -1375,23 +1367,31 @@
         "bluesky": 85.55,
         "mastodon": 4.33
       }
+    },
+    {
+      "t": "2026-12-05T14:17:11+00:00",
+      "score": 42,
+      "vol": {
+        "bluesky": 100.74,
+        "mastodon": 4.32
+      }
     }
   ],
   "ai": {
-    "updated": "2026-12-05T13:17:12+00:00",
-    "score": 30,
-    "level": "Side-Eyeing the Toaster",
-    "emoji": "👀",
-    "forecast": "Light suspicion of household appliances, clearing by lunch.",
+    "updated": "2026-12-05T14:17:11+00:00",
+    "score": 41,
+    "level": "Saying Please to the Chatbot",
+    "emoji": "🙏",
+    "forecast": "Widespread politeness toward software. Experts advise saying thank you, just in case.",
     "method": "word-list",
-    "sampleSize": 426,
+    "sampleSize": 440,
     "sources": {
-      "bluesky": 88,
-      "mastodon": 288,
+      "bluesky": 91,
+      "mastodon": 299,
       "news": 50
     },
     "bySource": {
-      "bluesky": 15,
+      "bluesky": 17,
       "mastodon": 7,
       "news": 2
     },
@@ -1403,22 +1403,14 @@
       "p(doom)",
       "singularity"
     ],
-    "intensity": 18,
+    "intensity": 19,
     "volume": {
-      "score": 36,
-      "ratio": 0.67,
+      "score": 53,
+      "ratio": 1.1,
       "learning": false,
-      "postsPerHour": 63
+      "postsPerHour": 127
     },
     "history": [
-      {
-        "t": "2026-11-28T14:17:11+00:00",
-        "score": 37,
-        "vol": {
-          "bluesky": 13.33,
-          "mastodon": 81.68
-        }
-      },
       {
         "t": "2026-11-28T15:17:14+00:00",
         "score": 53,
@@ -2754,11 +2746,19 @@
           "bluesky": 18.36,
           "mastodon": 44.22
         }
+      },
+      {
+        "t": "2026-12-05T14:17:11+00:00",
+        "score": 41,
+        "vol": {
+          "bluesky": 20.14,
+          "mastodon": 106.77
+        }
       }
     ],
-    "card": "data/cards/ai-202612050617.png",
-    "share": "share/ai.html?r=202612050617"
+    "card": "data/cards/ai-202612050717.png",
+    "share": "share/ai.html?r=202612050717"
   },
-  "card": "data/cards/main-202612050617.png",
-  "share": "share/main.html?r=202612050617"
+  "card": "data/cards/main-202612050717.png",
+  "share": "share/main.html?r=202612050717"
 }
