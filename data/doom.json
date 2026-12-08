@@ -1,45 +1,37 @@
 {
-  "updated": "2026-12-08T14:17:12+00:00",
-  "score": 42,
+  "updated": "2026-12-08T15:17:14+00:00",
+  "score": 46,
   "level": "Stockpiling Beans",
   "emoji": "🟠",
   "forecast": "Heavy hysteria moving in. Canned goods advisory in effect until further notice.",
   "method": "word-list",
-  "sampleSize": 519,
+  "sampleSize": 515,
   "sources": {
-    "bluesky": 169,
+    "bluesky": 165,
     "mastodon": 300,
     "news": 50
   },
   "bySource": {
     "bluesky": 21,
     "mastodon": 14,
-    "news": 1
+    "news": 0
   },
   "topWords": [
     "apocalypse",
     "collapse",
-    "it's over",
     "doomsday",
+    "it's over",
     "crisis",
     "mark my words"
   ],
   "intensity": 30,
   "volume": {
-    "score": 48,
-    "ratio": 0.96,
+    "score": 54,
+    "ratio": 1.11,
     "learning": false,
-    "postsPerHour": 72
+    "postsPerHour": 89
   },
   "history": [
-    {
-      "t": "2026-12-01T14:17:14+00:00",
-      "score": 48,
-      "vol": {
-        "bluesky": 89.48,
-        "mastodon": 4.93
-      }
-    },
     {
       "t": "2026-12-01T15:17:13+00:00",
       "score": 44,
@@ -1375,50 +1367,50 @@
         "bluesky": 67.83,
         "mastodon": 3.88
       }
+    },
+    {
+      "t": "2026-12-08T15:17:14+00:00",
+      "score": 46,
+      "vol": {
+        "bluesky": 84.96,
+        "mastodon": 3.88
+      }
     }
   ],
   "ai": {
-    "updated": "2026-12-08T14:17:12+00:00",
-    "score": 56,
-    "level": "Saying Please to the Chatbot",
-    "emoji": "🙏",
-    "forecast": "Widespread politeness toward software. Experts advise saying thank you, just in case.",
+    "updated": "2026-12-08T15:17:14+00:00",
+    "score": 62,
+    "level": "Unplugging Everything",
+    "emoji": "🔌",
+    "forecast": "Smart-fridge watch in effect. Several residents report their thermostat 'looked at them funny'.",
     "method": "word-list",
-    "sampleSize": 450,
+    "sampleSize": 458,
     "sources": {
-      "bluesky": 100,
+      "bluesky": 108,
       "mastodon": 300,
       "news": 50
     },
     "bySource": {
-      "bluesky": 16,
-      "mastodon": 7,
+      "bluesky": 15,
+      "mastodon": 6,
       "news": 1
     },
     "topWords": [
       "agi",
       "superintelligence",
-      "ai slop",
       "singularity",
+      "ai slop",
       "ai bubble",
       "p(doom)"
     ],
-    "intensity": 18,
+    "intensity": 17,
     "volume": {
-      "score": 77,
-      "ratio": 2.14,
+      "score": 87,
+      "ratio": 2.75,
       "learning": false,
-      "postsPerHour": 470
+      "postsPerHour": 753
     },
     "history": [
-      {
-        "t": "2026-12-01T14:17:14+00:00",
-        "score": 44,
-        "vol": {
-          "bluesky": 17.31,
-          "mastodon": 121.38
-        }
-      },
       {
         "t": "2026-12-01T15:17:13+00:00",
         "score": 39,
@@ -2754,11 +2746,19 @@
           "bluesky": 16.83,
           "mastodon": 453.3
         }
+      },
+      {
+        "t": "2026-12-08T15:17:14+00:00",
+        "score": 62,
+        "vol": {
+          "bluesky": 18.17,
+          "mastodon": 734.87
+        }
       }
     ],
-    "card": "data/cards/ai-202612080717.png",
-    "share": "share/ai.html?r=202612080717"
+    "card": "data/cards/ai-202612080817.png",
+    "share": "share/ai.html?r=202612080817"
   },
-  "card": "data/cards/main-202612080717.png",
-  "share": "share/main.html?r=202612080717"
+  "card": "data/cards/main-202612080817.png",
+  "share": "share/main.html?r=202612080817"
 }
