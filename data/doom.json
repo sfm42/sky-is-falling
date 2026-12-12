@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-12T08:17:11+00:00",
-  "score": 31,
+  "updated": "2026-12-12T09:17:13+00:00",
+  "score": 34,
   "level": "Clutching Pearls",
   "emoji": "🟡",
   "forecast": "Partly anxious with scattered gasps. Keep a fainting couch handy.",
   "method": "word-list",
-  "sampleSize": 485,
+  "sampleSize": 477,
   "sources": {
-    "bluesky": 135,
+    "bluesky": 127,
     "mastodon": 300,
     "news": 50
   },
@@ -26,20 +26,12 @@
   ],
   "intensity": 31,
   "volume": {
-    "score": 31,
-    "ratio": 0.6,
+    "score": 36,
+    "ratio": 0.68,
     "learning": false,
-    "postsPerHour": 34
+    "postsPerHour": 44
   },
   "history": [
-    {
-      "t": "2026-12-05T08:17:12+00:00",
-      "score": 32,
-      "vol": {
-        "bluesky": 40.53,
-        "mastodon": 4.44
-      }
-    },
     {
       "t": "2026-12-05T09:17:12+00:00",
       "score": 31,
@@ -1375,25 +1367,33 @@
         "bluesky": 30.38,
         "mastodon": 3.69
       }
+    },
+    {
+      "t": "2026-12-12T09:17:13+00:00",
+      "score": 34,
+      "vol": {
+        "bluesky": 39.9,
+        "mastodon": 3.66
+      }
     }
   ],
   "ai": {
-    "updated": "2026-12-12T08:17:11+00:00",
+    "updated": "2026-12-12T09:17:13+00:00",
     "score": 18,
     "level": "Mild Robot Concern",
     "emoji": "🤖",
     "forecast": "Calm conditions. The robots are mostly just autocompleting emails today.",
     "method": "word-list",
-    "sampleSize": 429,
+    "sampleSize": 417,
     "sources": {
-      "bluesky": 84,
-      "mastodon": 295,
+      "bluesky": 81,
+      "mastodon": 286,
       "news": 50
     },
     "bySource": {
       "bluesky": 15,
       "mastodon": 6,
-      "news": 1
+      "news": 2
     },
     "topWords": [
       "agi",
@@ -1401,24 +1401,16 @@
       "ai bubble",
       "superintelligence",
       "p(doom)",
-      "singularity"
+      "apocalypse"
     ],
-    "intensity": 16,
+    "intensity": 17,
     "volume": {
       "score": 19,
-      "ratio": 0.42,
+      "ratio": 0.43,
       "learning": false,
-      "postsPerHour": 44
+      "postsPerHour": 46
     },
     "history": [
-      {
-        "t": "2026-12-05T08:17:12+00:00",
-        "score": 31,
-        "vol": {
-          "bluesky": 18.11,
-          "mastodon": 53.26
-        }
-      },
       {
         "t": "2026-12-05T09:17:12+00:00",
         "score": 43,
@@ -2754,11 +2746,19 @@
           "bluesky": 16.67,
           "mastodon": 27.48
         }
+      },
+      {
+        "t": "2026-12-12T09:17:13+00:00",
+        "score": 18,
+        "vol": {
+          "bluesky": 14.83,
+          "mastodon": 30.78
+        }
       }
     ],
-    "card": "data/cards/ai-202612120117.png",
-    "share": "share/ai.html?r=202612120117"
+    "card": "data/cards/ai-202612120217.png",
+    "share": "share/ai.html?r=202612120217"
   },
-  "card": "data/cards/main-202612120117.png",
-  "share": "share/main.html?r=202612120117"
+  "card": "data/cards/main-202612120217.png",
+  "share": "share/main.html?r=202612120217"
 }
