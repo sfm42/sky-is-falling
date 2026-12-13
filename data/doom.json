@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-13T15:17:11+00:00",
-  "score": 42,
+  "updated": "2026-12-13T16:17:11+00:00",
+  "score": 45,
   "level": "Stockpiling Beans",
   "emoji": "🟠",
   "forecast": "Heavy hysteria moving in. Canned goods advisory in effect until further notice.",
   "method": "word-list",
-  "sampleSize": 488,
+  "sampleSize": 501,
   "sources": {
-    "bluesky": 138,
+    "bluesky": 151,
     "mastodon": 300,
     "news": 50
   },
   "bySource": {
-    "bluesky": 21,
-    "mastodon": 15,
+    "bluesky": 23,
+    "mastodon": 14,
     "news": 0
   },
   "topWords": [
@@ -22,24 +22,16 @@
     "it's over",
     "crisis",
     "doomsday",
-    "wake up"
+    "end times"
   ],
   "intensity": 31,
   "volume": {
-    "score": 48,
-    "ratio": 0.94,
+    "score": 53,
+    "ratio": 1.08,
     "learning": false,
-    "postsPerHour": 63
+    "postsPerHour": 82
   },
   "history": [
-    {
-      "t": "2026-12-06T15:17:11+00:00",
-      "score": 38,
-      "vol": {
-        "bluesky": 68.68,
-        "mastodon": 3.89
-      }
-    },
     {
       "t": "2026-12-06T16:17:11+00:00",
       "score": 42,
@@ -1375,25 +1367,33 @@
         "bluesky": 58.94,
         "mastodon": 3.86
       }
+    },
+    {
+      "t": "2026-12-13T16:17:11+00:00",
+      "score": 45,
+      "vol": {
+        "bluesky": 77.9,
+        "mastodon": 3.8
+      }
     }
   ],
   "ai": {
-    "updated": "2026-12-13T15:17:11+00:00",
-    "score": 42,
+    "updated": "2026-12-13T16:17:11+00:00",
+    "score": 43,
     "level": "Saying Please to the Chatbot",
     "emoji": "🙏",
     "forecast": "Widespread politeness toward software. Experts advise saying thank you, just in case.",
     "method": "word-list",
     "sampleSize": 446,
     "sources": {
-      "bluesky": 102,
-      "mastodon": 294,
+      "bluesky": 107,
+      "mastodon": 289,
       "news": 50
     },
     "bySource": {
       "bluesky": 15,
       "mastodon": 7,
-      "news": 1
+      "news": 0
     },
     "topWords": [
       "agi",
@@ -1403,22 +1403,14 @@
       "p(doom)",
       "dead internet"
     ],
-    "intensity": 17,
+    "intensity": 18,
     "volume": {
-      "score": 55,
-      "ratio": 1.14,
+      "score": 57,
+      "ratio": 1.23,
       "learning": false,
-      "postsPerHour": 144
+      "postsPerHour": 160
     },
     "history": [
-      {
-        "t": "2026-12-06T15:17:11+00:00",
-        "score": 32,
-        "vol": {
-          "bluesky": 13.33,
-          "mastodon": 79.95
-        }
-      },
       {
         "t": "2026-12-06T16:17:11+00:00",
         "score": 33,
@@ -2754,11 +2746,19 @@
           "bluesky": 17.83,
           "mastodon": 125.83
         }
+      },
+      {
+        "t": "2026-12-13T16:17:11+00:00",
+        "score": 43,
+        "vol": {
+          "bluesky": 18.33,
+          "mastodon": 141.2
+        }
       }
     ],
-    "card": "data/cards/ai-202612130817.png",
-    "share": "share/ai.html?r=202612130817"
+    "card": "data/cards/ai-202612130917.png",
+    "share": "share/ai.html?r=202612130917"
   },
-  "card": "data/cards/main-202612130817.png",
-  "share": "share/main.html?r=202612130817"
+  "card": "data/cards/main-202612130917.png",
+  "share": "share/main.html?r=202612130917"
 }
