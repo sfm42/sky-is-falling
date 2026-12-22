@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-22T09:17:37+00:00",
-  "score": 29,
+  "updated": "2026-12-22T10:17:18+00:00",
+  "score": 31,
   "level": "Clutching Pearls",
   "emoji": "🟡",
   "forecast": "Partly anxious with scattered gasps. Keep a fainting couch handy.",
   "method": "word-list",
-  "sampleSize": 478,
+  "sampleSize": 475,
   "sources": {
-    "bluesky": 128,
+    "bluesky": 125,
     "mastodon": 300,
     "news": 50
   },
   "bySource": {
     "bluesky": 23,
-    "mastodon": 14,
+    "mastodon": 13,
     "news": 0
   },
   "topWords": [
@@ -26,20 +26,12 @@
   ],
   "intensity": 30,
   "volume": {
-    "score": 28,
-    "ratio": 0.54,
+    "score": 31,
+    "ratio": 0.59,
     "learning": false,
-    "postsPerHour": 73
+    "postsPerHour": 84
   },
   "history": [
-    {
-      "t": "2026-12-15T10:17:12+00:00",
-      "score": 45,
-      "vol": {
-        "bluesky": 93.8,
-        "mastodon": 4.26
-      }
-    },
     {
       "t": "2026-12-15T11:17:19+00:00",
       "score": 33,
@@ -1375,18 +1367,26 @@
         "bluesky": 68.05,
         "mastodon": 4.66
       }
+    },
+    {
+      "t": "2026-12-22T10:17:18+00:00",
+      "score": 31,
+      "vol": {
+        "bluesky": 79.74,
+        "mastodon": 4.67
+      }
     }
   ],
   "ai": {
-    "updated": "2026-12-22T09:17:37+00:00",
-    "score": 36,
-    "level": "Side-Eyeing the Toaster",
-    "emoji": "👀",
-    "forecast": "Light suspicion of household appliances, clearing by lunch.",
+    "updated": "2026-12-22T10:17:18+00:00",
+    "score": 50,
+    "level": "Saying Please to the Chatbot",
+    "emoji": "🙏",
+    "forecast": "Widespread politeness toward software. Experts advise saying thank you, just in case.",
     "method": "word-list",
-    "sampleSize": 433,
+    "sampleSize": 424,
     "sources": {
-      "bluesky": 94,
+      "bluesky": 85,
       "mastodon": 289,
       "news": 50
     },
@@ -1400,25 +1400,17 @@
       "ai slop",
       "superintelligence",
       "p(doom)",
-      "singularity",
-      "dangerous"
+      "dangerous",
+      "rogue ai"
     ],
-    "intensity": 20,
+    "intensity": 19,
     "volume": {
-      "score": 45,
-      "ratio": 0.88,
+      "score": 66,
+      "ratio": 1.55,
       "learning": false,
-      "postsPerHour": 104
+      "postsPerHour": 154
     },
     "history": [
-      {
-        "t": "2026-12-15T10:17:12+00:00",
-        "score": 31,
-        "vol": {
-          "bluesky": 16.83,
-          "mastodon": 57.07
-        }
-      },
       {
         "t": "2026-12-15T11:17:19+00:00",
         "score": 30,
@@ -2754,11 +2746,19 @@
           "bluesky": 16.5,
           "mastodon": 87.01
         }
+      },
+      {
+        "t": "2026-12-22T10:17:18+00:00",
+        "score": 50,
+        "vol": {
+          "bluesky": 38.92,
+          "mastodon": 114.87
+        }
       }
     ],
-    "card": "data/cards/ai-202612220217.png",
-    "share": "share/ai.html?r=202612220217"
+    "card": "data/cards/ai-202612220317.png",
+    "share": "share/ai.html?r=202612220317"
   },
-  "card": "data/cards/main-202612220217.png",
-  "share": "share/main.html?r=202612220217"
+  "card": "data/cards/main-202612220317.png",
+  "share": "share/main.html?r=202612220317"
 }
