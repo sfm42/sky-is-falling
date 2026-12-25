@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-25T10:17:17+00:00",
-  "score": 30,
+  "updated": "2026-12-25T11:17:18+00:00",
+  "score": 29,
   "level": "Clutching Pearls",
   "emoji": "🟡",
   "forecast": "Partly anxious with scattered gasps. Keep a fainting couch handy.",
   "method": "word-list",
-  "sampleSize": 462,
+  "sampleSize": 456,
   "sources": {
-    "bluesky": 112,
+    "bluesky": 106,
     "mastodon": 300,
     "news": 50
   },
@@ -26,20 +26,12 @@
   ],
   "intensity": 29,
   "volume": {
-    "score": 30,
-    "ratio": 0.58,
+    "score": 29,
+    "ratio": 0.56,
     "learning": false,
-    "postsPerHour": 55
+    "postsPerHour": 54
   },
   "history": [
-    {
-      "t": "2026-12-18T11:17:17+00:00",
-      "score": 39,
-      "vol": {
-        "bluesky": 229.18,
-        "mastodon": 4.88
-      }
-    },
     {
       "t": "2026-12-18T12:17:12+00:00",
       "score": 45,
@@ -1375,11 +1367,19 @@
         "bluesky": 50.13,
         "mastodon": 4.56
       }
+    },
+    {
+      "t": "2026-12-25T11:17:18+00:00",
+      "score": 29,
+      "vol": {
+        "bluesky": 49.39,
+        "mastodon": 4.43
+      }
     }
   ],
   "ai": {
-    "updated": "2026-12-25T10:17:17+00:00",
-    "score": 36,
+    "updated": "2026-12-25T11:17:18+00:00",
+    "score": 33,
     "level": "Side-Eyeing the Toaster",
     "emoji": "👀",
     "forecast": "Light suspicion of household appliances, clearing by lunch.",
@@ -1391,7 +1391,7 @@
       "news": 50
     },
     "bySource": {
-      "bluesky": 17,
+      "bluesky": 19,
       "mastodon": 7,
       "news": 0
     },
@@ -1401,24 +1401,16 @@
       "ai slop",
       "rogue ai",
       "ai bubble",
-      "p(doom)"
+      "apocalypse"
     ],
-    "intensity": 18,
+    "intensity": 19,
     "volume": {
-      "score": 46,
-      "ratio": 0.91,
+      "score": 41,
+      "ratio": 0.78,
       "learning": false,
-      "postsPerHour": 198
+      "postsPerHour": 147
     },
     "history": [
-      {
-        "t": "2026-12-18T11:17:17+00:00",
-        "score": 23,
-        "vol": {
-          "bluesky": 13.67,
-          "mastodon": 45.14
-        }
-      },
       {
         "t": "2026-12-18T12:17:12+00:00",
         "score": 31,
@@ -2754,11 +2746,19 @@
           "bluesky": 12.17,
           "mastodon": 185.51
         }
+      },
+      {
+        "t": "2026-12-25T11:17:18+00:00",
+        "score": 33,
+        "vol": {
+          "bluesky": 12.17,
+          "mastodon": 135.0
+        }
       }
     ],
-    "card": "data/cards/ai-202612250317.png",
-    "share": "share/ai.html?r=202612250317"
+    "card": "data/cards/ai-202612250417.png",
+    "share": "share/ai.html?r=202612250417"
   },
-  "card": "data/cards/main-202612250317.png",
-  "share": "share/main.html?r=202612250317"
+  "card": "data/cards/main-202612250417.png",
+  "share": "share/main.html?r=202612250417"
 }
