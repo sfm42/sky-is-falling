@@ -1,45 +1,37 @@
 {
-  "updated": "2026-12-26T07:17:17+00:00",
-  "score": 36,
+  "updated": "2026-12-26T08:17:15+00:00",
+  "score": 33,
   "level": "Clutching Pearls",
   "emoji": "🟡",
   "forecast": "Partly anxious with scattered gasps. Keep a fainting couch handy.",
   "method": "word-list",
-  "sampleSize": 468,
+  "sampleSize": 472,
   "sources": {
-    "bluesky": 118,
+    "bluesky": 122,
     "mastodon": 300,
     "news": 50
   },
   "bySource": {
-    "bluesky": 22,
+    "bluesky": 23,
     "mastodon": 13,
-    "news": 2
+    "news": 1
   },
   "topWords": [
     "apocalypse",
     "collapse",
-    "it's over",
     "doomsday",
+    "it's over",
     "crisis",
     "armageddon"
   ],
   "intensity": 30,
   "volume": {
-    "score": 39,
-    "ratio": 0.74,
+    "score": 35,
+    "ratio": 0.65,
     "learning": false,
-    "postsPerHour": 80
+    "postsPerHour": 64
   },
   "history": [
-    {
-      "t": "2026-12-19T08:17:16+00:00",
-      "score": 15,
-      "vol": {
-        "bluesky": 34.78,
-        "mastodon": 4.8
-      }
-    },
     {
       "t": "2026-12-19T09:17:18+00:00",
       "score": 32,
@@ -1375,50 +1367,50 @@
         "bluesky": 76.38,
         "mastodon": 3.97
       }
+    },
+    {
+      "t": "2026-12-26T08:17:15+00:00",
+      "score": 33,
+      "vol": {
+        "bluesky": 59.77,
+        "mastodon": 3.95
+      }
     }
   ],
   "ai": {
-    "updated": "2026-12-26T07:17:17+00:00",
-    "score": 35,
+    "updated": "2026-12-26T08:17:15+00:00",
+    "score": 38,
     "level": "Side-Eyeing the Toaster",
     "emoji": "👀",
     "forecast": "Light suspicion of household appliances, clearing by lunch.",
     "method": "word-list",
-    "sampleSize": 424,
+    "sampleSize": 428,
     "sources": {
-      "bluesky": 74,
-      "mastodon": 300,
+      "bluesky": 79,
+      "mastodon": 299,
       "news": 50
     },
     "bySource": {
-      "bluesky": 14,
+      "bluesky": 15,
       "mastodon": 8,
       "news": 1
     },
     "topWords": [
       "agi",
       "ai slop",
-      "fear",
       "superintelligence",
+      "fear",
       "rogue ai",
       "singularity"
     ],
-    "intensity": 18,
+    "intensity": 19,
     "volume": {
-      "score": 44,
-      "ratio": 0.84,
+      "score": 49,
+      "ratio": 0.98,
       "learning": false,
-      "postsPerHour": 73
+      "postsPerHour": 130
     },
     "history": [
-      {
-        "t": "2026-12-19T08:17:16+00:00",
-        "score": 33,
-        "vol": {
-          "bluesky": 14.33,
-          "mastodon": 95.42
-        }
-      },
       {
         "t": "2026-12-19T09:17:18+00:00",
         "score": 33,
@@ -2754,11 +2746,19 @@
           "bluesky": 26.17,
           "mastodon": 46.47
         }
+      },
+      {
+        "t": "2026-12-26T08:17:15+00:00",
+        "score": 38,
+        "vol": {
+          "bluesky": 13.67,
+          "mastodon": 116.39
+        }
       }
     ],
-    "card": "data/cards/ai-202612260017.png",
-    "share": "share/ai.html?r=202612260017"
+    "card": "data/cards/ai-202612260117.png",
+    "share": "share/ai.html?r=202612260117"
   },
-  "card": "data/cards/main-202612260017.png",
-  "share": "share/main.html?r=202612260017"
+  "card": "data/cards/main-202612260117.png",
+  "share": "share/main.html?r=202612260117"
 }
