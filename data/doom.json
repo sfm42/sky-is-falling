@@ -1,45 +1,37 @@
 {
-  "updated": "2026-12-26T09:17:18+00:00",
-  "score": 36,
+  "updated": "2026-12-26T10:17:20+00:00",
+  "score": 30,
   "level": "Clutching Pearls",
   "emoji": "🟡",
   "forecast": "Partly anxious with scattered gasps. Keep a fainting couch handy.",
   "method": "word-list",
-  "sampleSize": 466,
+  "sampleSize": 467,
   "sources": {
-    "bluesky": 116,
+    "bluesky": 117,
     "mastodon": 300,
     "news": 50
   },
   "bySource": {
-    "bluesky": 23,
+    "bluesky": 22,
     "mastodon": 13,
     "news": 2
   },
   "topWords": [
     "apocalypse",
     "collapse",
-    "doomsday",
     "it's over",
+    "doomsday",
     "crisis",
-    "armageddon"
+    "wake up"
   ],
-  "intensity": 30,
+  "intensity": 29,
   "volume": {
-    "score": 39,
-    "ratio": 0.73,
+    "score": 31,
+    "ratio": 0.58,
     "learning": false,
-    "postsPerHour": 79
+    "postsPerHour": 51
   },
   "history": [
-    {
-      "t": "2026-12-19T10:17:14+00:00",
-      "score": 34,
-      "vol": {
-        "bluesky": 174.69,
-        "mastodon": 4.82
-      }
-    },
     {
       "t": "2026-12-19T11:17:21+00:00",
       "score": 33,
@@ -1375,19 +1367,27 @@
         "bluesky": 74.87,
         "mastodon": 3.95
       }
+    },
+    {
+      "t": "2026-12-26T10:17:20+00:00",
+      "score": 30,
+      "vol": {
+        "bluesky": 47.3,
+        "mastodon": 3.96
+      }
     }
   ],
   "ai": {
-    "updated": "2026-12-26T09:17:18+00:00",
-    "score": 44,
+    "updated": "2026-12-26T10:17:20+00:00",
+    "score": 50,
     "level": "Saying Please to the Chatbot",
     "emoji": "🙏",
     "forecast": "Widespread politeness toward software. Experts advise saying thank you, just in case.",
     "method": "word-list",
-    "sampleSize": 426,
+    "sampleSize": 430,
     "sources": {
-      "bluesky": 81,
-      "mastodon": 295,
+      "bluesky": 83,
+      "mastodon": 297,
       "news": 50
     },
     "bySource": {
@@ -1400,25 +1400,17 @@
       "ai slop",
       "superintelligence",
       "rogue ai",
-      "fear",
-      "p(doom)"
+      "apocalypse",
+      "fear"
     ],
     "intensity": 19,
     "volume": {
-      "score": 57,
-      "ratio": 1.21,
+      "score": 66,
+      "ratio": 1.55,
       "learning": false,
-      "postsPerHour": 177
+      "postsPerHour": 170
     },
     "history": [
-      {
-        "t": "2026-12-19T10:17:14+00:00",
-        "score": 39,
-        "vol": {
-          "bluesky": 14.0,
-          "mastodon": 162.86
-        }
-      },
       {
         "t": "2026-12-19T11:17:21+00:00",
         "score": 34,
@@ -2754,11 +2746,19 @@
           "bluesky": 14.17,
           "mastodon": 163.07
         }
+      },
+      {
+        "t": "2026-12-26T10:17:20+00:00",
+        "score": 50,
+        "vol": {
+          "bluesky": 27.56,
+          "mastodon": 142.59
+        }
       }
     ],
-    "card": "data/cards/ai-202612260217.png",
-    "share": "share/ai.html?r=202612260217"
+    "card": "data/cards/ai-202612260317.png",
+    "share": "share/ai.html?r=202612260317"
   },
-  "card": "data/cards/main-202612260217.png",
-  "share": "share/main.html?r=202612260217"
+  "card": "data/cards/main-202612260317.png",
+  "share": "share/main.html?r=202612260317"
 }
