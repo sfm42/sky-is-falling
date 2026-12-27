@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-27T04:17:17+00:00",
-  "score": 45,
-  "level": "Stockpiling Beans",
-  "emoji": "🟠",
-  "forecast": "Heavy hysteria moving in. Canned goods advisory in effect until further notice.",
+  "updated": "2026-12-27T05:17:17+00:00",
+  "score": 39,
+  "level": "Clutching Pearls",
+  "emoji": "🟡",
+  "forecast": "Partly anxious with scattered gasps. Keep a fainting couch handy.",
   "method": "word-list",
-  "sampleSize": 520,
+  "sampleSize": 522,
   "sources": {
-    "bluesky": 170,
+    "bluesky": 172,
     "mastodon": 300,
     "news": 50
   },
   "bySource": {
-    "bluesky": 20,
+    "bluesky": 19,
     "mastodon": 13,
-    "news": 1
+    "news": 0
   },
   "topWords": [
     "apocalypse",
@@ -26,20 +26,12 @@
   ],
   "intensity": 29,
   "volume": {
-    "score": 53,
-    "ratio": 1.07,
+    "score": 45,
+    "ratio": 0.87,
     "learning": false,
-    "postsPerHour": 169
+    "postsPerHour": 110
   },
   "history": [
-    {
-      "t": "2026-12-20T05:17:16+00:00",
-      "score": 39,
-      "vol": {
-        "bluesky": 249.97,
-        "mastodon": 4.73
-      }
-    },
     {
       "t": "2026-12-20T06:17:24+00:00",
       "score": 39,
@@ -1375,50 +1367,50 @@
         "bluesky": 165.44,
         "mastodon": 3.65
       }
+    },
+    {
+      "t": "2026-12-27T05:17:17+00:00",
+      "score": 39,
+      "vol": {
+        "bluesky": 105.99,
+        "mastodon": 3.67
+      }
     }
   ],
   "ai": {
-    "updated": "2026-12-27T04:17:17+00:00",
-    "score": 36,
+    "updated": "2026-12-27T05:17:17+00:00",
+    "score": 35,
     "level": "Side-Eyeing the Toaster",
     "emoji": "👀",
     "forecast": "Light suspicion of household appliances, clearing by lunch.",
     "method": "word-list",
-    "sampleSize": 433,
+    "sampleSize": 425,
     "sources": {
-      "bluesky": 83,
+      "bluesky": 75,
       "mastodon": 300,
       "news": 50
     },
     "bySource": {
-      "bluesky": 16,
+      "bluesky": 15,
       "mastodon": 8,
       "news": 0
     },
     "topWords": [
       "agi",
-      "ai slop",
       "superintelligence",
-      "ai bubble",
+      "ai slop",
       "rogue ai",
+      "ai bubble",
       "p(doom)"
     ],
-    "intensity": 19,
+    "intensity": 20,
     "volume": {
-      "score": 45,
-      "ratio": 0.86,
+      "score": 43,
+      "ratio": 0.83,
       "learning": false,
-      "postsPerHour": 102
+      "postsPerHour": 99
     },
     "history": [
-      {
-        "t": "2026-12-20T05:17:16+00:00",
-        "score": 33,
-        "vol": {
-          "bluesky": 15.0,
-          "mastodon": 66.89
-        }
-      },
       {
         "t": "2026-12-20T06:17:24+00:00",
         "score": 21,
@@ -2754,11 +2746,19 @@
           "bluesky": 14.17,
           "mastodon": 87.34
         }
+      },
+      {
+        "t": "2026-12-27T05:17:17+00:00",
+        "score": 35,
+        "vol": {
+          "bluesky": 13.0,
+          "mastodon": 86.33
+        }
       }
     ],
-    "card": "data/cards/ai-202612262117.png",
-    "share": "share/ai.html?r=202612262117"
+    "card": "data/cards/ai-202612262217.png",
+    "share": "share/ai.html?r=202612262217"
   },
-  "card": "data/cards/main-202612262117.png",
-  "share": "share/main.html?r=202612262117"
+  "card": "data/cards/main-202612262217.png",
+  "share": "share/main.html?r=202612262217"
 }
