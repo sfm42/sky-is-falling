@@ -1,20 +1,20 @@
 {
-  "updated": "2027-01-01T03:17:11+00:00",
-  "score": 44,
+  "updated": "2027-01-01T04:17:15+00:00",
+  "score": 43,
   "level": "Stockpiling Beans",
   "emoji": "🟠",
   "forecast": "Heavy hysteria moving in. Canned goods advisory in effect until further notice.",
   "method": "word-list",
-  "sampleSize": 582,
+  "sampleSize": 570,
   "sources": {
-    "bluesky": 232,
+    "bluesky": 220,
     "mastodon": 300,
     "news": 50
   },
   "bySource": {
     "bluesky": 21,
     "mastodon": 12,
-    "news": 0
+    "news": 1
   },
   "topWords": [
     "apocalypse",
@@ -22,24 +22,16 @@
     "it's over",
     "doomsday",
     "armageddon",
-    "mark my words"
+    "end times"
   ],
   "intensity": 29,
   "volume": {
-    "score": 52,
-    "ratio": 1.06,
+    "score": 50,
+    "ratio": 0.99,
     "learning": false,
-    "postsPerHour": 120
+    "postsPerHour": 105
   },
   "history": [
-    {
-      "t": "2026-12-25T04:17:13+00:00",
-      "score": 25,
-      "vol": {
-        "bluesky": 40.83,
-        "mastodon": 4.57
-      }
-    },
     {
       "t": "2026-12-25T05:17:17+00:00",
       "score": 34,
@@ -1375,30 +1367,38 @@
         "bluesky": 117.02,
         "mastodon": 3.41
       }
+    },
+    {
+      "t": "2027-01-01T04:17:15+00:00",
+      "score": 43,
+      "vol": {
+        "bluesky": 102.02,
+        "mastodon": 3.41
+      }
     }
   ],
   "ai": {
-    "updated": "2027-01-01T03:17:11+00:00",
+    "updated": "2027-01-01T04:17:15+00:00",
     "score": 21,
     "level": "Side-Eyeing the Toaster",
     "emoji": "👀",
     "forecast": "Light suspicion of household appliances, clearing by lunch.",
     "method": "word-list",
-    "sampleSize": 453,
+    "sampleSize": 458,
     "sources": {
-      "bluesky": 103,
+      "bluesky": 108,
       "mastodon": 300,
       "news": 50
     },
     "bySource": {
-      "bluesky": 16,
+      "bluesky": 15,
       "mastodon": 8,
       "news": 1
     },
     "topWords": [
       "agi",
-      "superintelligence",
       "ai slop",
+      "superintelligence",
       "ai bubble",
       "singularity",
       "p(doom)"
@@ -1411,14 +1411,6 @@
       "postsPerHour": 46
     },
     "history": [
-      {
-        "t": "2026-12-25T04:17:13+00:00",
-        "score": 20,
-        "vol": {
-          "bluesky": 17.67,
-          "mastodon": 30.48
-        }
-      },
       {
         "t": "2026-12-25T05:17:17+00:00",
         "score": 22,
@@ -2754,11 +2746,19 @@
           "bluesky": 21.01,
           "mastodon": 24.7
         }
+      },
+      {
+        "t": "2027-01-01T04:17:15+00:00",
+        "score": 21,
+        "vol": {
+          "bluesky": 20.67,
+          "mastodon": 25.45
+        }
       }
     ],
-    "card": "data/cards/ai-202612312017.png",
-    "share": "share/ai.html?r=202612312017"
+    "card": "data/cards/ai-202612312117.png",
+    "share": "share/ai.html?r=202612312117"
   },
-  "card": "data/cards/main-202612312017.png",
-  "share": "share/main.html?r=202612312017"
+  "card": "data/cards/main-202612312117.png",
+  "share": "share/main.html?r=202612312117"
 }
