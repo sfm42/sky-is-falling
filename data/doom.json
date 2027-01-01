@@ -1,18 +1,18 @@
 {
-  "updated": "2027-01-01T12:17:11+00:00",
-  "score": 29,
+  "updated": "2027-01-01T13:17:12+00:00",
+  "score": 39,
   "level": "Clutching Pearls",
   "emoji": "🟡",
   "forecast": "Partly anxious with scattered gasps. Keep a fainting couch handy.",
   "method": "word-list",
-  "sampleSize": 478,
+  "sampleSize": 473,
   "sources": {
-    "bluesky": 128,
+    "bluesky": 123,
     "mastodon": 300,
     "news": 50
   },
   "bySource": {
-    "bluesky": 21,
+    "bluesky": 22,
     "mastodon": 13,
     "news": 1
   },
@@ -22,24 +22,16 @@
     "it's over",
     "doomsday",
     "crisis",
-    "wake up"
+    "warning"
   ],
   "intensity": 29,
   "volume": {
-    "score": 29,
-    "ratio": 0.55,
+    "score": 44,
+    "ratio": 0.85,
     "learning": false,
-    "postsPerHour": 35
+    "postsPerHour": 79
   },
   "history": [
-    {
-      "t": "2026-12-25T13:17:16+00:00",
-      "score": 30,
-      "vol": {
-        "bluesky": 51.02,
-        "mastodon": 4.39
-      }
-    },
     {
       "t": "2026-12-25T14:17:15+00:00",
       "score": 36,
@@ -1375,50 +1367,50 @@
         "bluesky": 31.97,
         "mastodon": 3.36
       }
+    },
+    {
+      "t": "2027-01-01T13:17:12+00:00",
+      "score": 39,
+      "vol": {
+        "bluesky": 75.47,
+        "mastodon": 3.36
+      }
     }
   ],
   "ai": {
-    "updated": "2027-01-01T12:17:11+00:00",
-    "score": 41,
+    "updated": "2027-01-01T13:17:12+00:00",
+    "score": 42,
     "level": "Saying Please to the Chatbot",
     "emoji": "🙏",
     "forecast": "Widespread politeness toward software. Experts advise saying thank you, just in case.",
     "method": "word-list",
-    "sampleSize": 417,
+    "sampleSize": 430,
     "sources": {
-      "bluesky": 67,
+      "bluesky": 80,
       "mastodon": 300,
       "news": 50
     },
     "bySource": {
-      "bluesky": 15,
-      "mastodon": 9,
+      "bluesky": 14,
+      "mastodon": 8,
       "news": 0
     },
     "topWords": [
       "agi",
-      "superintelligence",
       "ai slop",
+      "superintelligence",
       "ai bubble",
-      "singularity",
-      "fear"
+      "fear",
+      "singularity"
     ],
-    "intensity": 20,
+    "intensity": 19,
     "volume": {
-      "score": 52,
-      "ratio": 1.05,
+      "score": 55,
+      "ratio": 1.14,
       "learning": false,
-      "postsPerHour": 240
+      "postsPerHour": 236
     },
     "history": [
-      {
-        "t": "2026-12-25T13:17:16+00:00",
-        "score": 37,
-        "vol": {
-          "bluesky": 13.17,
-          "mastodon": 160.26
-        }
-      },
       {
         "t": "2026-12-25T14:17:15+00:00",
         "score": 37,
@@ -2754,11 +2746,19 @@
           "bluesky": 11.17,
           "mastodon": 228.44
         }
+      },
+      {
+        "t": "2027-01-01T13:17:12+00:00",
+        "score": 42,
+        "vol": {
+          "bluesky": 13.33,
+          "mastodon": 223.05
+        }
       }
     ],
-    "card": "data/cards/ai-202701010517.png",
-    "share": "share/ai.html?r=202701010517"
+    "card": "data/cards/ai-202701010617.png",
+    "share": "share/ai.html?r=202701010617"
   },
-  "card": "data/cards/main-202701010517.png",
-  "share": "share/main.html?r=202701010517"
+  "card": "data/cards/main-202701010617.png",
+  "share": "share/main.html?r=202701010617"
 }
